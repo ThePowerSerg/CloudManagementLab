@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Environment.Api/Environment.Api.csproj" />
+  <Project Path="Health.Api/Health.Api.csproj" />
+</Solution>
