@@ -98,5 +98,7 @@ record EnvironmentHealth(
     string Customer,
     string CloudProvider,
     string Status,
-    int CpuUsage,
-    int MemoryUsage);
+    double? ResponseTimeMs,
+    int? HttpStatusCode,
+    DateTime LastCheckedUtc,
+    string? Error);
